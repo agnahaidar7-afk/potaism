@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1b140f">
+  <title>potaism — Fresh Potato, Delicious Taste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">P</div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <button class="brand" data-page="home" aria-label="Kembali ke beranda">
+      <span class="brand-mark">P</span>
+      <span><strong>POTAISM</strong><small>POTATO CULTURE</small></span>
+    </button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <button class="nav-link active" data-page="home">Home</button>
+      <button class="nav-link" data-page="about">About Us</button>
+      <button class="nav-link" data-page="menu">Menu</button>
+      <button class="nav-link" data-page="catering">Catering</button>
+      <button class="nav-link" data-page="promo">Promo</button>
+      <button class="nav-link" data-page="contact">Contact Us</button>
+    </nav>
+    <button class="cart-button" id="cartButton" aria-label="Buka keranjang">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.4L21 7H6M10 20a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm9 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="page active" id="home-page">
+      <div class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow reveal">WELCOME TO POTAISM</p>
+          <h1 class="hero-title reveal">Fresh Potato,<br><em>Delicious Taste.</em></h1>
+          <p class="hero-sub reveal">Kentang premium dengan sentuhan rasa yang berani.</p>
+          <button class="primary-button reveal" data-page="menu">Explore Our Menu <span>→</span></button>
+        </div>
+        <div class="hero-meta">
+          <span>01</span>
+          <div><i></i></div>
+          <span>04</span>
+        </div>
+      </div>
+      <div class="quick-nav">
+        <button data-page="menu"><span>01</span><strong>Our Menu</strong><i>→</i></button>
+        <button data-page="about"><span>02</span><strong>About Us</strong><i>→</i></button>
+        <button data-page="contact"><span>03</span><strong>Contact Us</strong><i>→</i></button>
+      </div>
+      <div class="review-section">
+        <div class="section-heading"><p>Customer Reviews</p><h2>Apa Kata Mereka</h2></div>
+        <div class="review-slider" id="reviewSlider">
+          <article class="review-card active">
+            <div class="review-avatar">AS</div>
+            <div><div class="stars">★★★★★</div><p>“Kentangnya hangat, teksturnya sempurna, dan saosnya benar-benar kaya rasa. Jadi tempat favorit untuk makan sore.”</p><strong>Anita S.</strong></div>
+          </article>
+          <article class="review-card">
+            <div class="review-avatar">BR</div>
+            <div><div class="stars">★★★★★</div><p>“Pesanan cepat sampai dan rasanya konsisten. Loaded Potato-nya paling enak!”</p><strong>Bima R.</strong></div>
+          </article>
+          <article class="review-card">
+            <div class="review-avatar">CW</div>
+            <div><div class="stars">★★★★★</div><p>“Tempatnya premium tapi tetap nyaman. Cocok untuk santap bersama teman dan keluarga.”</p><strong>Citra W.</strong></div>
+          </article>
+        </div>
+        <div class="review-dots" id="reviewDots"><button class="active" aria-label="Ulasan 1"></button><button aria-label="Ulasan 2"></button><button aria-label="Ulasan 3"></button></div>
+      </div>
+    </section>
+
+    <section class="page" id="about-page">
+      <div class="inner-page">
+        <div class="section-heading"><p>Our Story</p><h2>Lebih dari Sekadar Kentang</h2></div>
+        <div class="about-grid">
+          <div class="about-copy reveal-on-view">
+            <span class="label">DIREKAM SEJAK 2024</span>
+            <h3>Rasa lokal dengan sentuhan modern.</h3>
+            <p>PotaIism lahir dari kecintaan pada kentang: bahan sederhana yang bisa menjadi pengalaman makan istimewa. Kami memilih bahan segar setiap hari dan meraciknya menjadi hidangan hangat yang penuh karakter.</p>
+            <blockquote>“Fresh from the kitchen, served from the heart.”</blockquote>
+            <button class="text-button" data-page="menu">Lihat hidangan kami <span>→</span></button>
+          </div>
+          <div class="about-photo reveal-on-view">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85" alt="Hidangan kentang Potaism">
+            <div class="photo-tag"><strong>100%</strong><span>Fresh<br>Ingredients</span></div>
+          </div>
+        </div>
+        <div class="values-grid">
+          <article><span>01</span><h3>Fresh</h3><p>Bahan dipilih segar setiap hari untuk rasa terbaik.</p></article>
+          <article><span>02</span><h3>Healthy</h3><p>Porsi seimbang, proses bersih, dan bahan berkualitas.</p></article>
+          <article><span>03</span><h3>Delicious</h3><p>Racikan rasa berani yang dibuat untuk dinikmati.</p></article>
+        </div>
+        <div class="vision reveal-on-view">
+          <p>VISI & MISI</p><h3>Menjadikan kentang sebagai hidangan premium yang dekat dengan semua orang.</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="menu-page">
+      <div class="inner-page menu-page">
+        <div class="section-heading menu-heading">
+          <div><p>Our Selection</p><h2>Pilih Rasa Favoritmu</h2></div>
+          <div class="category-tabs" id="categoryTabs">
+            <button class="active" data-category="all">Semua</button>
+            <button data-category="potato">Potato & Main</button>
+            <button data-category="snacks">Snacks</button>
+            <button data-category="drinks">Drinks</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="page" id="catering-page">
+      <div class="inner-page">
+        <div class="catering-hero">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Potaism catering">
+          <div class="catering-content">
+            <p>PRIVATE & CORPORATE</p>
+            <h2>Potato Feast<br>for Every Occasion</h2>
+            <p>Dari meeting kecil hingga perayaan besar, Potaism siap menyajikan hidangan kentang hangat dengan standar premium.</p>
+            <a class="primary-button" id="cateringWhatsApp" href="#" target="_blank" rel="noopener">Pesan Catering <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="promo-page">
+      <div class="inner-page">
+        <div class="section-heading"><p>Special Offers</p><h2>Promo Minggu Ini</h2></div>
+        <div class="promo-grid">
+          <article class="promo-card featured">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1100&q=85" alt="Loaded potato promo">
+            <div class="promo-shade"></div>
+            <span class="discount">20% OFF</span>
+            <div class="promo-info"><p>LOADED POTATO COMBO</p><h3>Double the Crunch</h3><div class="prices"><del>Rp 75.000</del><strong>Rp 60.000</strong></div><button class="primary-button promo-buy" data-product-id="loaded">Beli Sekarang <span>→</span></button></div>
+          </article>
+          <article class="promo-card side">
+            <img src="https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=800&q=85" alt="Minuman promo">
+            <span class="discount">BUY 2 GET 1</span>
+            <div class="promo-info"><p>FRESH DRINKS</p><h3>Cool Down</h3><button class="text-button" data-page="menu">Pilih Menu <span>→</span></button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="contact-page">
+      <div class="inner-page contact-page">
+        <div class="section-heading"><p>Find Us</p><h2>Datang dan Nikmati</h2></div>
+        <div class="contact-grid">
+          <div class="contact-details reveal-on-view">
+            <div class="contact-block"><span>01</span><div><small>Alamat</small><p>Waringinrejo, Cemani Grogol, Sukoharjo</p></div></div>
+            <div class="contact-block"><span>02</span><div><small>Hubungi</small><p><a href="https://wa.me/6281912351840" target="_blank" rel="noopener">0819 1235 1840</a><br><a href="mailto:agnahaidar7@gmail.com">agnahaidar7@gmail.com</a></p></div></div>
+            <div class="contact-block"><span>03</span><div><small>Jam Operasional</small><p>Senin–Jumat: 08.00–01.00<br>Sabtu–Minggu: 09.00–03.00</p></div></div>
+            <div class="socials">
+              <a href="https://www.instagram.com/screamonmyearpods?srtk=MW43cmpnNHlnbjE1MQ%3D%3D&utm_source=qrdan" target="_blank" rel="noopener">Instagram ↗</a>
+              <a href="https://share.google/Nyp1kMIfuit4QPc54" target="_blank" rel="noopener">Google Maps ↗</a>
+            </div>
+          </div>
+          <div class="map-card reveal-on-view">
+            <iframe title="Lokasi Potaism" src="https://maps.google.com/maps?q=Waringinrejo%20Cemani%20Grogol%20Sukoharjo&t=&z=14&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+            <a class="map-link" href="https://share.google/Nyp1kMIfuit4QPc54" target="_blank" rel="noopener">Buka di Google Maps <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="order-strip" id="orderStrip">
+    <div>
+      <p>READY FOR YOUR TABLE</p>
+      <h2>Fresh Potato Is Waiting For You</h2>
+    </div>
+    <button class="primary-button" data-page="menu">Order Now <span>→</span></button>
+  </section>
+
+  <footer>
+    <div class="footer-brand"><span>P</span><div><strong>POTAISM</strong><small>POTATO CULTURE</small></div></div>
+    <p>Waringinrejo, Cemani Grogol, Sukoharjo</p>
+    <div class="footer-links"><button data-page="home">Home</button><button data-page="menu">Menu</button><button data-page="contact">Contact</button></div>
+    <small>© 2026 Potaism. All rights reserved.</small>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja">
+    <div class="cart-header"><div><p>YOUR SELECTION</p><h2>Shopping Cart</h2></div><button id="cartClose" aria-label="Tutup keranjang">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Subtotal</span><strong id="cartSubtotal">Rp 0</strong></div>
+      <button class="checkout-button" id="checkoutButton">Checkout via WhatsApp <span>→</span></button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"><span>✓</span><p>Ditambahkan ke keranjang</p></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
